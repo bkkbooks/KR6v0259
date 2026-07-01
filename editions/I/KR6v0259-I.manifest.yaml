@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6v0259/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0259/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 雷明香造像記
+  identifiers:
+    krp: KR6v0259
+    cbeta: I01n0083
+    cbeta_old_id: I01n0083
+    authorityid: CA0008218
+    json_key: I0083
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0083.xml
+    old_id: I01n0083
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0259_000-I.yaml, hash: 'sha256:afc4295f61142da59c4e9b4b82c704cd25236908d9cdf33c88a1ca08321e9ccb'}
+  - {seq: 1, filename: KR6v0259_001-I.yaml, hash: 'sha256:63f91a231ee18eb1142b6edb89d05f2c15bb5224e50b3839d3d0b888f9431b80'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0259_000-I.markers.yaml, hash: 'sha256:a620f2b9e1735ca89c1aa7a7ddbc459362e58b406cab7b6f11cd3e20958bdc20'}
+  - {seq: 1, role: markers, filename: assets/KR6v0259_001-I.markers.yaml, hash: 'sha256:aead8f64ec42813ffcbd71f47fe5618a333fadd855383d20613d5cb4964f28dd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 338
+  label: 雷明香造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-2
+    span:
+    - body
+    - 56
+    - 56
+  label: 之二　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-3
+    span:
+    - body
+    - 94
+    - 94
+  label: 之三　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-4
+    span:
+    - body
+    - 241
+    - 241
+  label: 之四　碑陰
+  type: mulu
+  level: 1
+hash: sha256:8ded7c9a61b2c2d9496d5a45e84d122fb045c7255ba82fd901474cc7dd8320ed

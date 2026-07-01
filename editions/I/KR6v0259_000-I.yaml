@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0259/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 雷明香造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0083.xml
+    old_id: I01n0083
+hash: sha256:afc4295f61142da59c4e9b4b82c704cd25236908d9cdf33c88a1ca08321e9ccb

@@ -1,0 +1,82 @@
+canonical_identifier: bkk:krp/KR6v0259/v1
+canonical_location: https://kanripo.org/bkk/KR6v0259/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 雷明香造像記
+  identifiers:
+    alt_id:
+    - I01n0083
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0083.xml
+    old_id: I01n0083
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0259_000.yaml, hash: 'sha256:afc4295f61142da59c4e9b4b82c704cd25236908d9cdf33c88a1ca08321e9ccb'}
+  - {seq: 1, filename: KR6v0259_001.yaml, hash: 'sha256:a1d2c5ea9f9c5f1a11e5feb3c1a0d4b2cfdae874d3cf86d0a7580f513b90749d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0259_001.markers.yaml, hash: 'sha256:32c20caad1088c301d62c34ebe08c2a2aa3c798ffa504ece20bedfb7abd6e78d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 338
+  label: 雷明香造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-2
+    span:
+    - body
+    - 56
+    - 56
+  label: 之二　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-3
+    span:
+    - body
+    - 94
+    - 94
+  label: 之三　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0259_I_001-mulu-4
+    span:
+    - body
+    - 241
+    - 241
+  label: 之四　碑陰
+  type: mulu
+  level: 1
+hash: sha256:d2c38bc50d20825f9c87a5b352a3701e398eee4589d168e8da30beba7bbd5eb2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
