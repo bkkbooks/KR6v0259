@@ -130,6 +130,7 @@ markers:
   - {type: punctuation, offset: 149, content: 。, id: KR6v0259_I_001-bkkpn25}
   - {type: line-break, offset: 151, content: '', id: KR6v0259_I_001-0225c04, ed: I, 'n': 0225c04}
   - {type: punctuation, offset: 160, content: 。, id: KR6v0259_I_001-bkkpn26}
+  - {type: substitution, offset: 160, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19653}}
   - {type: punctuation, offset: 164, content: 。, id: KR6v0259_I_001-bkkpn27}
   - {type: punctuation, offset: 168, content: 。, id: KR6v0259_I_001-bkkpn28}
   - {type: line-break, offset: 170, content: '', id: KR6v0259_I_001-0225c05, ed: I, 'n': 0225c05}
@@ -142,7 +143,10 @@ markers:
   - {type: punctuation, offset: 186, content: 。, id: KR6v0259_I_001-bkkpn32}
   - {type: line-break, offset: 189, content: '', id: KR6v0259_I_001-0225c06, ed: I, 'n': 0225c06}
   - {type: punctuation, offset: 190, content: 。, id: KR6v0259_I_001-bkkpn33}
+  - {type: substitution, offset: 191, original: 湌, replacement: 餐, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19592}}
   - {type: punctuation, offset: 194, content: 。, id: KR6v0259_I_001-bkkpn34}
+  - {type: substitution, offset: 194, original: 恒, replacement: 恆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20663}}
+  - {type: substitution, offset: 195, original: 与, replacement: 與, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16170}}
   - {type: punctuation, offset: 198, content: 。, id: KR6v0259_I_001-bkkpn35}
   - {type: variant, offset: 200, length: 1, content: 微, 佛拓: 󷥇}
   - {type: punctuation, offset: 202, content: 。, id: KR6v0259_I_001-bkkpn36}
@@ -152,6 +156,7 @@ markers:
   - {type: punctuation, offset: 215, content: 。, id: KR6v0259_I_001-bkkpn38}
   - {type: punctuation, offset: 217, content: 。, id: KR6v0259_I_001-bkkpn39}
   - {type: punctuation, offset: 221, content: 。, id: KR6v0259_I_001-bkkpn40}
+  - {type: substitution, offset: 223, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19653}}
   - {type: punctuation, offset: 225, content: 。, id: KR6v0259_I_001-bkkpn41}
   - {type: punctuation, offset: 225, content: □, id: KR6v0259_I_001-bkkpn42}
   - {type: line-break, offset: 225, content: '', id: KR6v0259_I_001-0225c08, ed: I, 'n': 0225c08}
@@ -208,6 +213,7 @@ markers:
   - {type: punctuation, offset: 263, content: □, id: KR6v0259_I_001-bkkpn48}
   - {type: indent, offset: 273, content: 　, id: KR6v0259_I_001-bkkind117}
   - {type: indent, offset: 273, content: 　, id: KR6v0259_I_001-bkkind118}
+  - {type: substitution, offset: 276, original: 鴞, replacement: 梟, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19456}}
   - {type: line-break, offset: 278, content: '', id: KR6v0259_I_001-0225d05, ed: I, 'n': 0225d05}
   - {type: indent, offset: 278, content: 　, id: KR6v0259_I_001-bkkind119}
   - {type: indent, offset: 278, content: 　, id: KR6v0259_I_001-bkkind120}
@@ -254,6 +260,7 @@ markers:
   - {type: indent, offset: 329, content: 　, id: KR6v0259_I_001-bkkind155}
   - {type: indent, offset: 329, content: 　, id: KR6v0259_I_001-bkkind156}
   - {type: punctuation, offset: 332, content: □, id: KR6v0259_I_001-bkkpn51}
+  - {type: substitution, offset: 337, original: 儁, replacement: 俊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16960}}
   - {type: xml-element, offset: 338, content: '', id: pI01p0225d0101_end, name: p, role: close, attrs: {'cb:type': pre, 'xml:id': pI01p0225d0101}}
   back: []
-hash: sha256:f8709a50a378e260437e26ba8321a3414b966caad5880890541cca87c5a4087b
+hash: sha256:0959823c8a90ff4c3466afb86a09f3e87467f9787e5395744cee82da99dfbd8b
